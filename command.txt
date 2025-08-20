@@ -8,3 +8,5 @@ command for adding username
 *git config --global user.name "name"
 command for adding email
 *git config --global user.email "email"
+command for adding changes in local repository to remote repository
+>
