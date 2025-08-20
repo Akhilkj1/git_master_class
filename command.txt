@@ -6,3 +6,5 @@ command for commiting git
 * git commit -m "commit"
 command for adding username
 *git config --global user.name "name"
+command for adding email
+*git config --global user.email "email"
