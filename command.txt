@@ -1,0 +1,8 @@
+command for initialising git
+* git init
+command for adding git 
+* git add-A 
+command for commiting git 
+* git commit -m "commit"
+command for adding username
+*git config --global user.name "name"
